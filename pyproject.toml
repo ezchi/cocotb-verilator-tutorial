@@ -1,0 +1,28 @@
+[project]
+name = "cocotb-verilator-tutorial"
+version = "0.1.0"
+description = "Tutorial for Cocotb with Verilator as Simulator"
+readme = "README.md"
+requires-python = ">=3.14"
+
+[tool.uv]
+# Tell uv to store the venv locally and keep lockfile deterministic
+package = false        # not a publishable package, just environment
+
+[dependency-groups]
+dev = [
+    "black>=25.11.0",
+    "cocotb>=2.0.0",
+    "epc>=0.0.5",
+    "orjson>=3.11.4",
+    "packaging>=25.0",
+    "paramiko>=4.0.0",
+    "rapidfuzz>=3.14.3",
+    "ruff>=0.14.4",
+    "setuptools>=80.9.0",
+    "sexpdata>=1.0.2",
+    "six>=1.17.0",
+    "watchdog>=6.0.0",
+    "basedpyright>=1.33.0",
+]
+
