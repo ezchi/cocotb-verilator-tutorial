@@ -205,3 +205,15 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# cocotb
+.python-version
+**/sim_build
+**/results.xml
+
+# Emacs
+**/*.el
+**/*.el~
+
+# uv
+**/uv.lock
